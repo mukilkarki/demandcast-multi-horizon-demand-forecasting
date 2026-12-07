@@ -1,0 +1,12 @@
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+torch
+lightning
+pytorch-forecasting
+shap
+streamlit
+fastapi
+uvicorn
